@@ -1,0 +1,8 @@
+Flask
+telethon
+python-telegram-bot
+requests
+aiohttp
+cryptg
+Pillow
+psutil
