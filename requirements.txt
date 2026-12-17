@@ -1,8 +1,8 @@
 Flask
-telethon
-python-telegram-bot
+Telethon
 requests
-aiohttp
-cryptg
-Pillow
-psutil
+gTTS
+torch
+transformers
+yt-dlp
+uvloop
